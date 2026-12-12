@@ -69,6 +69,8 @@ Cofounder | Cracked GTM  (hyperlinked to https://crackedgtm.ai)
 
 **"Where Cracked GTM Can Help"** (3 to 5 bullets)
 - Each bullet answers a pain from the current state section.
+- Give the offer a buyer-specific name where it fits (e.g. "your experimentation unit" for InMarket).
+- No pricing unless it was discussed on the call.
 - Lead with outbound when the pain is pipeline, written as ownership ("We own outbound to {buyer} on LinkedIn and email, to grow your weekly demo count"). Name the buyer titles from the call.
 - Never list events or creative stunts as a standalone bullet. They are the reason outbound gets a reply: "We use small {buyer} dinners and creative ideas (like Khaled's croissant drop) as the reason to reach out, so outbound stands out and builds the community around {company} at the same time." Stunts are ideas and advisory, not a promise to run them.
 - If the buyer siloes sales and marketing, lead with unifying them into one motion (core Cracked GTM thesis).
@@ -90,6 +92,37 @@ Cofounder | Cracked GTM  (hyperlinked to https://crackedgtm.ai)
 **After a proposal / pricing call** (same format, plus pricing)
 - After the current state section, recap pricing as concise bullets, each option a short header line like "Option 1, $6.66K/mo (advisory)" followed by 2 to 3 bullets, then a "Both options" block for shared terms
 - One sentence proposing the next step (e.g. a one week diagnostic with two days in person)
+- No deck line (they already know us)
+
+Proposal call example (Morphean; she asked for the two questions here)
+
+```
+Hi Rodrigue,
+
+Thanks for making the call work from the train today. Quick recap of where we landed.
+
+Option 1, $6.66K/mo (advisory)
+- Strategic advisory plus the partnership audit
+- Social concepts with your team to build the Morphean brand
+- We coach your team on running outbound
+
+Option 2, $10K/mo (embedded)
+- Khaled and I embedded with your team
+- We build the materials, work with partners and drive outbound ourselves
+
+Both options
+- 3 months with a check-in
+- Success fee of 10% on revenue we help move
+
+Before either, we'd start with a one week diagnostic, including two days in person with your team next week.
+
+Two questions for you
+1. What budget do you have in mind for the diagnostic week?
+2. Which two days next week work best, and should we meet in London or Switzerland?
+
+Talk tomorrow,
+Priyanka
+```
 
 ## Voice rules (hard)
 - No em dashes anywhere
