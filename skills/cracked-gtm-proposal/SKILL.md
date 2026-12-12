@@ -110,6 +110,8 @@ Check memory for the current numbers and confirm with Priyanka before you show a
 ## 9. Learned rules (Priyanka's past corrections)
 
 Cuts. Never include these:
+- Proof posts for a channel the buyer wasn't excited about, e.g. a founder LinkedIn content post when they didn't want their LinkedIn managed (Vicaro)
+- Paid add-ons the buyer didn't raise, e.g. a separate brand or website sprint. Bring them up live if at all (Vicaro)
 - "What's in the way", "Park for now", partner guardrails, "how this fits the raise", fundraising advice, Next Steps / to-do owner tables (a process map with an owner per step is fine), month-by-month timelines, product audits longer than three one-liners
 - Cheesy headers or taglines ("we did our homework", "Let's put productive hours back into...", "Let's make Q1 the quarter X starts closing", "we do the work, you stay close to it", "no long contracts, no hiring risk")
 - Assertive diagnoses of the client ("you have more demand than you think", "what's missing is a system")
@@ -120,6 +122,8 @@ Cuts. Never include these:
 - Heavy detail about a partner or integration the client only mentioned in passing
 
 Framing:
+- Events and creative stunts sit right under outbound as the reason to reach out ("Dinners and creative ideas as the ask"), never as a standalone channel. Stunts like the croissant drop are offered as creative ideas and advisory, not a commitment to run them (Vicaro)
+- Write the outbound item as ownership ("We own it end to end") (Vicaro)
 - Write the "where you are today" paragraph in second person and colloquially, like talking to them ("you've already got...", "now it's about..."), not a formal summary (ImagineArt).
 - When the client asks for ROI to justify the spend to cofounders or a board, a short payback block on the page is fine (engagement cost vs their average ACV, plus their own best past ROI example) (Tether).
 - Outbound is LinkedIn messages, not "LinkedIn and email" (Tether).
@@ -151,6 +155,7 @@ Framing:
 - Monthly cadence lists read like "Website & Case Study Improvement, Weekly Social Posting, Event / Conference Planning, Creative Stunts, Optional: Outbound".
 
 Visual:
+- When events are part of the plan, show the Wildcard executive dinner post (leeroo-assets/post-dinner.webp) beside Khaled's croissant post in the proof section (Vicaro)
 - Branding is always Cracked GTM's (paper, ink, red, yellow highlights, Archivo Black, hard ink shadows), never the client's palette or fonts, even when she asks for design forward. For pop, add a small bit of the client's own art or graphic (e.g. a tilted collage of their product imagery) and their logo small in the header lockup beside Cracked GTM's (ImagineArt).
 - Logo walls use only the logos on the crackedgtm.ai website wall, minus Securitize, under the label "We've run growth at" (Tether).
 - LinkedIn and X screenshots are full size and never cropped or stretched.
