@@ -6,6 +6,7 @@ Priyanka's custom Claude skills, backed up automatically.
 |---|---|
 | cracked-gtm-proposal | Client proposals, GTM plans and pricing from sales call transcripts |
 | cracked-gtm-campaign | Cracked GTM HeyReach outbound campaigns and ICP refresh |
+| cracked-gtm-follow-up | Post-call follow-up emails drafted into Gmail from the call transcript |
 
 ## How syncing works
 
