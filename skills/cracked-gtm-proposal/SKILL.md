@@ -1,6 +1,6 @@
 ---
 name: "cracked-gtm-proposal"
-description: "Use when Priyanka wants a Cracked GTM client proposal, GTM plan or pricing page built from a sales call transcript (e.g. 'build the proposal for X', 'proposal from the call')."
+description: "Use when Priyanka wants a Cracked GTM client proposal, GTM plan or pricing page built from a sales call transcript (e.g. 'build the proposal for X', 'proof from the call')."
 ---
 
 # Cracked GTM proposal
@@ -153,6 +153,9 @@ Framing:
 - The client's pain comes from what they said on the call, not from outside research. Check researched facts against the transcript before framing them as the problem (Morphean: theft and loss prevention, not missing-item disputes).
 - Leave out areas the client already has covered (e.g. padel via their agency).
 - Monthly cadence lists read like "Website & Case Study Improvement, Weekly Social Posting, Event / Conference Planning, Creative Stunts, Optional: Outbound".
+
+- Testimonials cover the whole team, not just Khaled. Show a quotes block with Priyanka's (Jill Braverman, UTR; Amrutha Gujjar, Waldium) beside Khaled's (Neha Mittal, Just AI; Stephen Campbell, Revamp), on the page and as its own deck slide (Lithex)
+- A deck for presenting on the call runs cover, where you are today, the plan, the first 2 weeks, day 30 and day 60, team, quotes, proof with post images, the logo wall, and pricing. Upload the photos, posts and logos from the crackedgtm repo into the deck so the images show (Lithex)
 
 Visual:
 - When events are part of the plan, show the Wildcard executive dinner post (leeroo-assets/post-dinner.webp) beside Khaled's croissant post in the proof section (Vicaro)
