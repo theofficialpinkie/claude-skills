@@ -1,6 +1,6 @@
 ---
 name: "cracked-gtm-proposal"
-description: "Use when Priyanka wants a Cracked GTM client proposal, GTM plan or pricing page built from a sales call transcript (e.g. 'build the proposal for X', 'proof from the call')."
+description: "Use when Priyanka wants a Cracked GTM client proposal, GTM plan or pricing page built from a sales call transcript (e.g. 'build the proposal for X', 'proposal from the call')."
 ---
 
 # Cracked GTM proposal
@@ -74,7 +74,7 @@ Aim for roughly 300 to 450 words on the page, with minimal scrolling:
 
 ## 6. Pricing
 
-Check memory for the current numbers and confirm with Priyanka before you show any price. Reference points:
+The flat price from Dec 14, 2026 on is $25K for a 3 month sprint. Show that one price unless Priyanka says otherwise; don't pitch monthly retainers or 6 month terms (DeepMark). Add-ons like the 20% recruiting fee still apply. Older reference points:
 - Current packages (Dec 2026), sold as sprints:
   - **First 10 outside the founder** (enterprise): $25K for a 3 month sprint, $50K for 6 months.
   - **Revive a broken motion** (stuck or stale revenue): $15K upfront plus $25K for 3 months, or $50K for 6 months.
@@ -156,6 +156,11 @@ Framing:
 
 - Testimonials cover the whole team, not just Khaled. Show a quotes block with Priyanka's (Jill Braverman, UTR; Amrutha Gujjar, Waldium) beside Khaled's (Neha Mittal, Just AI; Stephen Campbell, Revamp), on the page and as its own deck slide (Lithex)
 - A deck for presenting on the call runs cover, where you are today, the plan, the first 2 weeks, day 30 and day 60, team, quotes, proof with post images, the logo wall, and pricing. Upload the photos, posts and logos from the crackedgtm repo into the deck so the images show (Lithex)
+
+- Proposal decks for a live call drop the "first 2 weeks" and day 30/day 60 checkpoint slides unless Priyanka asks for them (Lithex)
+- The quotes slide has no "In their words" heading; the kicker and the quotes carry it (Lithex)
+- Say "close your current pipeline", not "re-engage" (Lithex)
+- Call an event a "flagship event" (a dinner or a talk) rather than naming a format like a fireside chat, unless the client asked for that format (Lithex)
 
 Visual:
 - When events are part of the plan, show the Wildcard executive dinner post (leeroo-assets/post-dinner.webp) beside Khaled's croissant post in the proof section (Vicaro)
