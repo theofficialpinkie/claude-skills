@@ -62,12 +62,14 @@ Cofounder | Cracked GTM  (hyperlinked to https://crackedgtm.ai)
 - Match the day it goes out. Sent the same day as the call: "Great chatting with you today." Sent later: "Great chatting with you yesterday." (or the weekday). Never say "today" for a call that wasn't today.
 - Second sentence names what's coming: "Here's a quick recap of the call, and I've linked a proposal below." (or "attached our deck below." when it's a deck after an initial call with no proposal yet)
 
-**"<Company> Current State"** (4 to 5 bullets)
+**"<Company> Current State"** (3 bullets, tightly targeted)
 - Lead with the pain the buyer mentioned most, stated plainly. Groundwork they've already done is optional and goes last.
 - Build bullets from near-verbatim transcript quotes, one fact per bullet, in Priyanka's tone. Be accurate to what they said. Quote a memorable word they used for their own problem (e.g. Marketing has mostly been "vibes").
 - Plain words, no shorthand.
 
-**"Where Cracked GTM Can Help"** (3 to 5 bullets)
+**"Where Cracked GTM Can Help"** (3 bullets, tightly targeted)
+- Exactly three bullets in each section (Dec 2026 feedback). Cut anything not core to the buyer's main pain, even if discussed (partner referrals, hiring help), and raise it live instead. The Vicaro example above predates this rule.
+- When the founder or CEO has a standout profile, lead outbound with their profile ("leading with Bindia's profile"), not "their network".
 - Each bullet answers a pain from the current state section.
 - Give the offer a buyer-specific name where it fits (e.g. "your experimentation unit" for InMarket).
 - No pricing unless it was discussed on the call.
@@ -81,7 +83,16 @@ Cofounder | Cracked GTM  (hyperlinked to https://crackedgtm.ai)
 
 **Proposal or deck line**
 - When a proposal page exists on crackedgtm.ai, link it instead of attaching a PDF: a line "GTM Proposal" hyperlinked to https://crackedgtm.ai/{slug}, then the password on the next line (the password equals the slug).
-- After an initial call with no proposal yet, attach the "Cracked GTM" Slides deck instead (tell Priyanka to export it as PDF and attach it in Gmail).
+- After an initial call with no proposal yet, attach the deck instead: "I've attached our deck with case studies below." Use the newest deck she has already sent (search her Sent mail for the latest "Cracked_GTM" PDF, download it with download_gmail_attachment and attach it), or, when a custom deck was built for this buyer, leave the attachment off and tell her to export that deck as PDF and attach it. First-call decks carry no pricing slide.
+
+**After an initial call where we promised a custom plan** (Earthena, Arcessio, Dec 2026)
+- Close with the plan promise, timing and who's joining, e.g. "Khaled and I will put together a custom launch plan with pricing before Tuesday, and we're looking forward to meeting Bindia then."
+- Offer the customer reference in one line if it came up.
+
+**After a pilot proposal call** (InMarket, Dec 2026)
+- Opener: "I've attached our deck and linked a step by step plan that maps out the pilot, including what we'd need from your team and time estimates."
+- Sections "Approach to Get {X} meetings in {N} weeks" (3 bullets) and "Success Criteria (Tiered)" (top tier moves to a longer plan, middle tier means tweaks, zero still gets a full audit and learnings), then a "Mutual Action Plan" line linked to the shared sheet
+- Close with the paperwork step, then the usual questions line naming the check-in day
 
 **Close**
 - Restate promises made on the call with the owner, e.g. "Khaled will connect you with a client reference shortly."
